@@ -4017,10 +4017,10 @@ function updateMobTopbarTitle(page, sub){
   };
   let icon = '';
   if(page==='overview'){
-    // Brand wordmark (two-tone, same as splash/sidebar/admin brand). Was
-    // 'JEE<span>Track</span>' — upstream branding that survived the
-    // whitelabel rename because it lives in JS, not in the HTML the rename
-    // script covered (user report #11: mobile homepage still showed it).
+    // Brand wordmark (two-tone, same as splash/sidebar/admin brand). Kept
+    // in JS on purpose — it must match the wordmark in the HTML shell
+    // (user report #11: mobile homepage briefly showed the old wordmark
+    // before this was set here).
     el.innerHTML = 'Jee Adv<span>Osint</span>';
     el.style.cssText = '';
   } else {

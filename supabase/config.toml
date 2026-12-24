@@ -1,5 +1,5 @@
-# Supabase CLI config for JEETrack edge function deploys.
-project_id = "jeetrack"
+# Supabase CLI config for JEE ADV OSINT edge function deploys.
+project_id = "jee-adv-osint"
 
 # The Razorpay webhook is called by Razorpay's servers (no Supabase JWT),
 # authenticated instead by the x-razorpay-signature HMAC inside the function.

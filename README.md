@@ -97,7 +97,7 @@ Frontend    Vanilla HTML · CSS · JavaScript
 Database    Supabase (PostgreSQL + Row Level Security)
 Auth        Supabase Auth
 Payments    Razorpay (checkout, webhooks, verification)
-AI Engine   Groq API  (LLaMA 3.3 70B Versatile, ~0.5s latency)
+AI Engine   Groq API  (GPT-OSS 120B, low latency)
 Functions   Supabase Edge Functions  (Deno / TypeScript)
 Email       Resend API
 Charts      Chart.js
@@ -144,7 +144,7 @@ JEE ADV OSINT/
 │       └── icons/                     # Favicons, PWA icons, email logo
 │           ├── favicon.svg, favicon.png
 │           ├── icon-152.png, icon-192.png
-│           └── jeetrack-logo-email.png
+│           └── osint-logo-email.png
 ├── supabase/
 │   └── functions/                     # Edge Functions (Deno / TypeScript)
 │       ├── ai-insights/               # Groq AI analysis
@@ -178,7 +178,7 @@ JEE ADV OSINT/
 
 ```bash
 git clone https://github.com/trigxon/JEEAdvOsint.git
-cd JEE ADV OSINT
+cd JEEAdvOsint
 ```
 
 ### 2 · Set up Supabase
@@ -309,7 +309,11 @@ The original idea, creative direction, product design, customisation and deploym
 
 ## 📄 License & Attribution
 
-JEE ADV OSINT is a whitelabelled deployment of [**JEETrack**](https://github.com/AmanxMishraDev/JEETrack) by Aman Mishra. Upstream licensing applies to the original source; all branding, customisation and deployment in this repository belong to [**@trigxon**](https://github.com/trigxon).
+**JEE ADV OSINT is an independently owned and independently developed project — it is not a white-label deployment of any other product.**
+
+The idea, creative direction, product design, code, branding, customisation and deployment of JEE ADV OSINT are the property of **[Abdul Rehman Khan Durrani (ARK DURRANI)](https://github.com/trigxon)**. This repository ships no open-source license; all rights are reserved by the owner.
+
+Third-party libraries and services used by this project (Supabase, Chart.js, jsPDF, Razorpay, Groq and others) remain the property of their respective authors and are used under their own licenses.
 
 ---
 
